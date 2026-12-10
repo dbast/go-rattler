@@ -483,7 +483,7 @@ checksum = "e4eba85ea1d0a966a983acd07deee566e67395d2d96b6fb39e62b5a833f1eb0b"
 name = "go-rattler-native"
 version = "0.0.1"
 dependencies = [
- "rattler_conda_version",
+ "rattler_conda_version 0.3.0",
  "rattler_lock",
 ]
 
@@ -1063,7 +1063,7 @@ dependencies = [
  "nom",
  "nom-language",
  "purl",
- "rattler_conda_version",
+ "rattler_conda_version 0.2.0",
  "rattler_digest",
  "rattler_macros",
  "rattler_redaction",
@@ -1089,6 +1089,19 @@ name = "rattler_conda_version"
 version = "0.2.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "ee922b54cd30c198e93c542096a0d671cefba1a97600768b2ec4af3c11c44f55"
+dependencies = [
+ "itertools 0.15.0",
+ "nom",
+ "serde",
+ "smallvec",
+ "thiserror 2.0.21",
+]
+
+[[package]]
+name = "rattler_conda_version"
+version = "0.3.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "0e8f368418a91617817c34ec666410baef00d098ec98282a9fdaae9bbb410883"
 dependencies = [
  "itertools 0.15.0",
  "nom",
